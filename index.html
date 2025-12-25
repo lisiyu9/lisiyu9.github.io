@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>教育技术学成长档案 - 李思雨</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 进度条 -->
+    <div class="progress-bar" id="progressBar"></div>
+
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">成长档案</a>
+            <ul class="nav-menu">
+                <li><a href="#home"><i class="fas fa-home"></i> 首页</a></li>
+                <li><a href="#plan"><i class="fas fa-map"></i> 规划</a></li>
+                <li><a href="#practice"><i class="fas fa-hands-helping"></i> 实践</a></li>
+                <li><a href="#growth"><i class="fas fa-chart-line"></i> 成长</a></li>
+                <li><a href="#works"><i class="fas fa-laptop-code"></i> 作品</a></li>
+                <li><a href="#reflection"><i class="fas fa-lightbulb"></i> 反思</a></li>
+            </ul>
+            <div class="nav-toggle" id="navToggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 封面页 -->
+    <section id="home" class="section cover-section">
+        <div class="cover-content">
+            <h1 class="cover-title">教育技术学成长档案</h1>
+            <h2 class="cover-subtitle">李思雨 | 教育技术学专业</h2>
+            <p class="cover-desc">2023-2025 · 大学三年成长记录</p>
+            
+            <!-- 背景音乐控制 -->
+            <div class="music-control">
+                <audio id="bgMusic" loop>
+                    <source src="bgm.mp3" type="audio/mpeg">
+                    您的浏览器不支持音频播放
+                </audio>
+                <button id="musicBtn" class="music-btn">
+                    <i class="fas fa-play"></i> 播放背景音乐
+                </button>
+            </div>
+            
+            <!-- 向下滚动提示 -->
+            <div class="scroll-down">
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- 规划篇 -->
+    <section id="plan" class="section">
+        <div class="container">
+            <h2 class="section-title"><i class="fas fa-map-marked-alt"></i> 大学规划</h2>
+            <div class="plan-content">
+                <div class="plan-left">
+                    <div class="plan-image">
+                        <img src="images/plan.jpg" alt="我的大学规划" id="planImg">
+                        <div class="zoom-overlay" id="planZoom">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                    <p class="image-caption">我的大学规划书（入学时撰写）</p>
+                </div>
+                <div class="plan-right">
+                    <div class="plan-points">
+                        <h3>规划要点</h3>
+                        <div class="point-item">
+                            <i class="fas fa-graduation-cap"></i>
+                            <div>
+                                <h4>学业目标</h4>
+                                <p>掌握教育技术核心理论，完成专业课程学习，GPA保持3.5以上</p>
+                            </div>
+                        </div>
+                        <div class="point-item">
+                            <i class="fas fa-tools"></i>
+                            <div>
+                                <h4>技能发展</h4>
+                                <p>熟练使用教学设计软件，掌握编程基础，提升媒体制作能力</p>
+                            </div>
+                        </div>
+                        <div class="point-item">
+                            <i class="fas fa-users"></i>
+                            <div>
+                                <h4>社会实践</h4>
+                                <p>参与教育公益活动，积累教学经验，建立专业人脉网络</p>
+                            </div>
+                        </div>
+                        <div class="point-item">
+                            <i class="fas fa-rocket"></i>
+                            <div>
+                                <h4>职业规划</h4>
+                                <p>成为教育科技产品设计师，推动技术赋能教育</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 实践篇 -->
+    <section id="practice" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title"><i class="fas fa-hands"></i> 社会实践</h2>
+            <div class="practice-content">
+                <div class="practice-card">
+                    <div class="practice-img">
+                        <img src="images/practice.jpg" alt="社会实践">
+                    </div>
+                    <div class="practice-text">
+                        <h3>暑期社会实践</h3>
+                        <p class="practice-time">2024年7月-8月</p>
+                        <div class="practice-desc">
+                            <p>在XX社区进行教育技术支持工作，协助教师制作多媒体课件，参与智慧教室建设。</p>
+                            <p>主要收获：</p>
+                            <ul>
+                                <li>了解中小学教育信息化现状</li>
+                                <li>实践教学设计理论</li>
+                                <li>掌握师生技术培训方法</li>
+                                <li>完成5000字实践报告</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="reading-section">
+                    <h3><i class="fas fa-book-reader"></i> 读书感受</h3>
+                    <div class="book-quotes">
+                        <blockquote>
+                            "技术不会取代教师，但使用技术的教师会取代不使用技术的教师。"
+                            <cite>—— 《数字化学习设计》</cite>
+                        </blockquote>
+                        <blockquote>
+                            "最好的教育技术是隐形的，它服务于学习目标而不是成为焦点。"
+                            <cite>—— 《教育技术学导论》读后感</cite>
+                        </blockquote>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 成长时间轴 -->
+    <section id="growth" class="section">
+        <div class="container">
+            <h2 class="section-title"><i class="fas fa-history"></i> 成长足迹</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-year">2023</div>
+                    <div class="timeline-content">
+                        <div class="timeline-img">
+                            <img src="images/photo2023.jpg" alt="大一">
+                        </div>
+                        <div class="timeline-text">
+                            <h3>大一 · 专业启蒙</h3>
+                            <p>建立对教育技术学的初步认识，培养专业兴趣</p>
+                            <ul>
+                                <li><strong>专业认知</strong>：学习教育技术学导论，理解技术与教育融合的意义</li>
+                                <li><strong>基础技能</strong>：掌握程序设计基础，建立技术思维</li>
+                                <li><strong>志愿服务</strong>：参加红十字协会暑假班活动，获得优秀志愿者</li>
+                                <li><strong>计算机基础</strong>：考取全国计算机MS Office二级证书</li>
+                                <li><strong>专业定位</strong>：初步明确教育技术专业发展方向</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-year">2024</div>
+                    <div class="timeline-content">
+                        <div class="timeline-img">
+                            <img src="images/photo2024.jpg" alt="大二">
+                        </div>
+                        <div class="timeline-text">
+                            <h3>大二 · 技能突破</h3>
+                            <p>专业技术能力显著提升，开始参与团队项目</p>
+                            <ul>
+                                <li><strong>竞赛起步</strong>：首次参加"蓝桥杯"全国软件大赛获湖北赛区三等奖</li>
+                                <li><strong>专业深化</strong>：学习教学设计、多媒体技术等核心课程</li>
+                                <li><strong>团队协作</strong>：开始参与计算机设计大赛项目组</li>
+                                <li><strong>技术实践</strong>：掌握信息可视化基础技术</li>
+                                <li><strong>教育理解</strong>：探索技术在教育场景中的应用模式</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+    <div class="timeline-year">2025</div>
+    <div class="timeline-content">
+        <div class="timeline-img">
+            <img src="images/photo2025.jpg" alt="大三">
+        </div>
+        <div class="timeline-text">
+            <h3>大三 · 专业深化</h3>
+            <p>专注教育技术理论学习与项目实践，明确发展方向</p>
+            <ul>
+                <li>项目：智慧教室设计方案（参与系统架构设计）</li>
+                <li>研究：开展《移动学习应用在基础教育中的应用研究》课题</li>
+                <li>竞赛：参与多项计算机设计大赛并担任技术核心</li>
+                <li>课程：深入学习教学设计、学习分析等核心课程</li>
+                <li>技能：掌握多种教育技术工具，提升技术整合能力</li>
+            </ul>
+        </div>
+    </div>
+</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 作品展示 -->
+    <!-- 作品展示 -->
+<section id="works" class="section bg-light">
+    <div class="container">
+        <h2 class="section-title"><i class="fas fa-laptop-code"></i> 作品与荣誉</h2>
+        <p class="section-subtitle">专业竞赛成果与项目经验</p>
+        
+        <div class="works-grid">
+            <!-- 软件著作权 -->
+            <div class="work-card">
+                <div class="work-img">
+                    <img src="images/works/work1.jpg" alt="软件著作权证书">
+                </div>
+                <div class="work-info">
+                    <h3>计算机软件著作权</h3>
+                    <p class="work-type">项目负责人 | 国家版权局认证</p>
+                    <p class="work-desc">担任计算机软件著作主导人，领导团队完成软件开发，获得中华人民共和国国家版权局计算机软件著作权登记证书</p>
+                    <div class="work-tags">
+                        <span>项目领导</span>
+                        <span>软件开发</span>
+                        <span>知识产权</span>
+                    </div>
+                    <div class="achievement-badge">
+                        <i class="fas fa-crown"></i> 国家级成果
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 蓝桥杯 -->
+            <div class="work-card">
+                <div class="work-img">
+                    <img src="images/works/work2.jpg" alt="蓝桥杯获奖证书">
+                </div>
+                <div class="work-info">
+                    <h3>蓝桥杯全国大赛</h3>
+                    <p class="work-type">个人竞赛 | 湖北省三等奖</p>
+                    <p class="work-desc">在第十六届"蓝桥杯"全国软件和信息技术专业人才大赛中获得湖北赛区三等奖，展示扎实的编程能力和算法思维</p>
+                    <div class="work-tags">
+                        <span>算法竞赛</span>
+                        <span>编程能力</span>
+                        <span>省级奖项</span>
+                    </div>
+                    <div class="achievement-badge">
+                        <i class="fas fa-medal"></i> 省级三等奖
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 计算机设计大赛-信息可视化 -->
+            <div class="work-card">
+                <div class="work-img">
+                    <img src="images/works/work4.jpg" alt="信息可视化作品">
+                </div>
+                <div class="work-info">
+                    <h3>计算机设计大赛</h3>
+                    <p class="work-type">信息可视化技术负责人 | 湖北省三等奖</p>
+                    <p class="work-desc">担任计算机设计大赛技术中信息可视化的职责，领导小组完成数据可视化作品，获得湖北省三等奖</p>
+                    <div class="work-tags">
+                        <span>数据可视化</span>
+                        <span>团队领导</span>
+                        <span>信息设计</span>
+                    </div>
+                    <div class="achievement-badge">
+                        <i class="fas fa-chart-bar"></i> 可视化专项
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 计算机设计大赛-微课设计 -->
+            <div class="work-card">
+                <div class="work-img">
+                    <img src="images/works/work3.jpg" alt="微课设计作品">
+                </div>
+                <div class="work-info">
+                    <h3>计算机设计大赛</h3>
+                    <p class="work-type">微课设计技术负责人 | 湖北省三等奖</p>
+                    <p class="work-desc">担任计算机设计大赛技术中微课设计的职责，领导小组完成教育微课开发，获得湖北省三等奖</p>
+                    <div class="work-tags">
+                        <span>教学设计</span>
+                        <span>微课开发</span>
+                        <span>教育技术</span>
+                    </div>
+                    <div class="achievement-badge">
+                        <i class="fas fa-video"></i> 教育应用
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 能力标签 -->
+        <div class="skills-summary">
+            <h3><i class="fas fa-star"></i> 核心能力体现</h3>
+            <div class="skills-tags">
+                <span class="skill-tag primary">
+                    <i class="fas fa-code"></i> 编程开发能力
+                </span>
+                <span class="skill-tag primary">
+                    <i class="fas fa-users"></i> 团队领导能力
+                </span>
+                <span class="skill-tag">
+                    <i class="fas fa-chart-line"></i> 数据分析与可视化
+                </span>
+                <span class="skill-tag">
+                    <i class="fas fa-graduation-cap"></i> 教学设计能力
+                </span>
+                <span class="skill-tag">
+                    <i class="fas fa-lightbulb"></i> 创新思维能力
+                </span>
+                <span class="skill-tag">
+                    <i class="fas fa-trophy"></i> 竞赛获奖经验
+                </span>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- 反思总结 -->
+    <section id="reflection" class="section">
+        <div class="container">
+            <h2 class="section-title"><i class="fas fa-lightbulb"></i> 反思与展望</h2>
+            
+            <div class="reflection-content">
+                <div class="reflection-section">
+                    <h3><i class="fas fa-cogs"></i> 能力发展反思</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <h4>教学设计能力</h4>
+                                <div class="skill-level">
+                                    <span class="level-dot active"></span>
+                                    <span class="level-dot active"></span>
+                                    <span class="level-dot active"></span>
+                                    <span class="level-dot"></span>
+                                    <span class="level-dot"></span>
+                                </div>
+                            </div>
+                            <p>从理论学习到实际应用，能够独立完成课程设计，但在差异化教学方面仍需加强。</p>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <h4>技术应用能力</h4>
+                                <div class="skill-level">
+                                    <span class="level-dot active"></span>
+                                    <span class="level-dot active"></span>
+                                    <span class="level-dot active"></span>
+                                    <span class="level-dot active"></span>
+                                    <span class="level-dot"></span>
+                                </div>
+                            </div>
+                            <p>熟练掌握多种教育技术工具，能够快速学习新技术，但在技术创新方面有待突破。</p>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <h4>研究分析能力</h4>
+                                <div class="skill-level">
+                                    <span class="level-dot active"></span>
+                                    <span class="level-dot active"></span>
+                                    <span class="level-dot"></span>
+                                    <span class="level-dot"></span>
+                                    <span class="level-dot"></span>
+                                </div>
+                            </div>
+                            <p>具备基础研究能力，能够进行文献综述，但在实证研究和数据分析方面需要提升。</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="reflection-section">
+                    <h3><i class="fas fa-road"></i> 未来发展规划</h3>
+                    <div class="future-plan">
+                        <div class="plan-step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <h4>短期目标（毕业前）</h4>
+                                <p>完成优秀毕业论文，完善作品集，掌握至少一项前沿教育技术</p>
+                            </div>
+                        </div>
+                        
+                        <div class="plan-step">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <h4>中期目标（3年内）</h4>
+                                <p>成为教育科技公司产品设计师，参与有影响力的教育产品开发</p>
+                            </div>
+                        </div>
+                        
+                        <div class="plan-step">
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <h4>长期愿景</h4>
+                                <p>推动教育公平，通过技术让优质教育资源惠及更多学习者</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="reflection-quote">
+                    <p>"教育的本质不是灌输，而是点燃火焰。" 三年大学学习让我明白，教育技术不只是工具，更是连接学习者与知识的桥梁。我将继续在技术赋能教育的道路上探索前行。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>教育技术学成长档案</h3>
+                    <p>© 2023 李思雨 · 教育技术学专业</p>
+                    <p>本作品用于《学习科学与技术》课程作业</p>
+                </div>
+                <div class="footer-contact">
+                    <p><i class="fas fa-envelope"></i> lisiyu@example.com</p>
+                    <p><i class="fas fa-phone"></i> 198-XXXX-XXXX</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-weixin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <p class="footer-note">本页面使用HTML5、CSS3和JavaScript开发，适配移动端和PC端</p>
+        </div>
+    </footer>
+
+    <!-- 图片放大模态框 -->
+    <div class="modal" id="imageModal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <img id="modalImage" src="" alt="">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
